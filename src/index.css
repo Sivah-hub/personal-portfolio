@@ -1,0 +1,52 @@
+:root{
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --accent:#0b69ff;
+  --text:#111827;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+}
+
+.container{
+  max-width:900px;
+  margin:40px auto;
+  padding:20px;
+}
+
+.header{
+  text-align:center;
+  margin-bottom:24px;
+}
+
+.name{
+  margin:0;
+  font-size:2.25rem;
+}
+
+.tagline{
+  margin:6px 0 0;
+  color:gray;
+}
+
+.card{
+  background:var(--card);
+  padding:18px;
+  border-radius:12px;
+  box-shadow:0 6px 18px rgba(15,23,42,0.06);
+  margin-bottom:16px;
+}
+
+.hobby-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.hobby{background:#fafbff;padding:12px;border-radius:8px}
+.skills-list{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.skill{background:#eef2ff;padding:8px 12px;border-radius:999px}
+
+.footer{text-align:center;color:gray;margin-top:16px;font-size:0.9rem}
